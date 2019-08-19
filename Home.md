@@ -19,4 +19,5 @@ This is a simple chat program via WifiDirect(P2P) on Android.
 
 3:get a little understand about the life cycle of Activity and Fragment, and the necessity of saving (restoring) variables using Bundle. However, I did not use Bundle in this program.
 
+4:"gravity" setting of TextView
 
