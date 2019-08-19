@@ -2,8 +2,6 @@
 
 This is a simple chat program via WifiDirect(P2P) on Android.
 
-![](https://github.com/cofwablade/WifiChat/blob/master/description/1.jpg)
-
 # Usage
 
 1:push [scan] button to scan peers on WifiDirect(P2P).  
@@ -23,3 +21,10 @@ This is a simple chat program via WifiDirect(P2P) on Android.
 
 4:"gravity" setting of TextView
 
+# Photos
+
+![](https://github.com/cofwablade/WifiChat/blob/master/description/1.jpg)
+![](https://github.com/cofwablade/WifiChat/blob/master/description/2.jpg)
+![](https://github.com/cofwablade/WifiChat/blob/master/description/3.jpg)
+![](https://github.com/cofwablade/WifiChat/blob/master/description/4.jpg)
+![](https://github.com/cofwablade/WifiChat/blob/master/description/5.jpg)
